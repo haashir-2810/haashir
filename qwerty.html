@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed Suhail F - Web Developer Resume" />
+
+  <title>Mohamed Suhail F | Resume</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #e9e9e9;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    .resume {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 18mm 17mm;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.12);
+    }
+
+    /* HEADER */
+    .header {
+      border-bottom: 2px solid #222;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .name {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #111;
+    }
+
+    .role {
+      margin-top: 3px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #555;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px 18px;
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: #444;
+    }
+
+    .contact a {
+      color: #333;
+      text-decoration: none;
+    }
+
+    /* SECTIONS */
+    .section {
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: #111;
+      border-bottom: 1px solid #cfcfcf;
+      padding-bottom: 5px;
+      margin-bottom: 9px;
+    }
+
+    .summary {
+      font-size: 11.5px;
+      color: #444;
+      text-align: justify;
+    }
+
+    /* EXPERIENCE */
+    .experience-item {
+      margin-bottom: 12px;
+    }
+
+    .experience-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .job-title {
+      font-size: 13px;
+      font-weight: 750;
+      color: #111;
+    }
+
+    .company {
+      font-size: 11.5px;
+      color: #555;
+      margin-top: 1px;
+    }
+
+    .date {
+      font-size: 10.5px;
+      color: #666;
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    ul {
+      margin-top: 5px;
+      padding-left: 17px;
+    }
+
+    li {
+      font-size: 11px;
+      margin-bottom: 3px;
+      color: #444;
+    }
+
+    /* EDUCATION */
+    .education-item {
+      margin-bottom: 9px;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .degree {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #111;
+    }
+
+    .institution {
+      font-size: 11px;
+      color: #555;
+      margin-top: 2px;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 22px;
+    }
+
+    .skill-group {
+      font-size: 11px;
+      color: #444;
+    }
+
+    .skill-group strong {
+      color: #111;
+      font-weight: 700;
+    }
+
+    /* PROJECTS */
+    .project {
+      margin-bottom: 10px;
+    }
+
+    .project-title {
+      font-size: 12px;
+      font-weight: 750;
+      color: #111;
+    }
+
+    .project-tech {
+      font-size: 10px;
+      color: #777;
+      margin: 2px 0 3px;
+    }
+
+    .project-description {
+      font-size: 11px;
+      color: #444;
+    }
+
+    /* TWO COLUMN */
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    /* ACHIEVEMENTS */
+    .simple-list {
+      padding-left: 17px;
+    }
+
+    /* PRINT */
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .resume {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        padding: 15mm 16mm;
+        box-shadow: none;
+      }
+    }
+
+    /* MOBILE */
+    @media screen and (max-width: 800px) {
+      body {
+        background: #fff;
+      }
+
+      .resume {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 25px 20px;
+        box-shadow: none;
+      }
+
+      .name {
+        font-size: 27px;
+      }
+
+      .experience-header,
+      .education-header {
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .date {
+        text-align: left;
+      }
+
+      .skills,
+      .two-column {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="resume">
+
+    <!-- HEADER -->
+    <header class="header">
+
+      <h1 class="name">MOHAMED SUHAIL F</h1>
+
+      <p class="role">
+        Junior Web Developer | Full-Stack Developer | SEO Analyst
+      </p>
+
+      <div class="contact">
+        <span>Adhirampattinam, Tamil Nadu, India</span>
+        <span>+91 XXXXX XXXXX</span>
+
+        <a href="mailto:your.email@gmail.com">
+          your.email@gmail.com
+        </a>
+
+        <a href="https://github.com/" target="_blank">
+          GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/" target="_blank">
+          LinkedIn
+        </a>
+
+        <a href="https://hallmark-excellence.vercel.app/" target="_blank">
+          Portfolio
+        </a>
+      </div>
+
+    </header>
+
+
+    <!-- PROFILE -->
+    <section class="section">
+
+      <h2 class="section-title">Professional Summary</h2>
+
+      <p class="summary">
+        BE Computer Science and Engineering student with hands-on experience
+        in modern web development, backend development, SEO, and UI design.
+        Skilled in building responsive and scalable web applications using
+        React, JavaScript, Node.js, Express.js, Supabase, MongoDB and
+        Tailwind CSS. Experienced in deploying applications using Vercel,
+        Render and GitHub, with practical knowledge of REST APIs,
+        authentication, databases, cloud storage and e-commerce workflows.
+      </p>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section class="section">
+
+      <h2 class="section-title">Experience</h2>
+
+      <div class="experience-item">
+
+        <div class="experience-header">
+
+          <div>
+            <div class="job-title">
+              Junior Web Developer Intern
+            </div>
+
+            <div class="company">
+              YourOfficePartners
+            </div>
+          </div>
+
+          <div class="date">
+            Internship
+          </div>
+
+        </div>
+
+        <ul>
+          <li>
+            Developed and maintained responsive websites using HTML, CSS,
+            JavaScript and modern frontend technologies.
+          </li>
+
+          <li>
+            Worked on frontend UI development, responsive layouts and
+            website performance improvements.
+          </li>
+
+          <li>
+            Implemented SEO improvements including on-page optimization,
+            metadata, sitemap and performance enhancements.
+          </li>
+
+          <li>
+            Collaborated on business websites and digital content to improve
+            usability and online visibility.
+          </li>
+        </ul>
+
+      </div>
+
+
+      <div class="experience-item">
+
+        <div class="experience-header">
+
+          <div>
+            <div class="job-title">
+              Web Development / Technical Projects
+            </div>
+
+            <div class="company">
+              Personal &amp; Client Projects
+            </div>
+          </div>
+
+          <div class="date">
+            Ongoing
+          </div>
+
+        </div>
+
+        <ul>
+
+          <li>
+            Built full-stack web applications using React, Node.js,
+            Express.js and Supabase.
+          </li>
+
+          <li>
+            Developed REST APIs for authentication, products, categories,
+            orders and user management.
+          </li>
+
+          <li>
+            Integrated Cloudinary for cloud-based product image management.
+          </li>
+
+          <li>
+            Implemented transactional email workflows using Brevo for
+            customer order confirmations and admin notifications.
+          </li>
+
+          <li>
+            Deployed frontend applications on Vercel and backend services
+            on Render.
+          </li>
+
+        </ul>
+
+      </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section class="section">
+
+      <h2 class="section-title">Education</h2>
+
+      <div class="education-item">
+
+        <div class="education-header">
+
+          <div>
+            <div class="degree">
+              Bachelor of Engineering (B.E.) - Computer Science and Engineering
+            </div>
+
+            <div class="institution">
+              M.S.A.J. College of Engineering
+            </div>
+          </div>
+
+          <div class="date">
+            2024 - Present
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="section">
+
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills">
+
+        <div class="skill-group">
+          <strong>Languages:</strong>
+          HTML, CSS, JavaScript, TypeScript
+        </div>
+
+        <div class="skill-group">
+          <strong>Frontend:</strong>
+          React, Vite, Tailwind CSS
+        </div>
+
+        <div class="skill-group">
+          <strong>Backend:</strong>
+          Node.js, Express.js, REST APIs
+        </div>
+
+        <div class="skill-group">
+          <strong>Database:</strong>
+          Supabase, PostgreSQL, MongoDB
+        </div>
+
+        <div class="skill-group">
+          <strong>Cloud:</strong>
+          Cloudinary, Vercel, Render
+        </div>
+
+        <div class="skill-group">
+          <strong>Tools:</strong>
+          Git, GitHub, VS Code, npm
+        </div>
+
+        <div class="skill-group">
+          <strong>SEO:</strong>
+          On-page SEO, Sitemap, Metadata,
+          Performance Optimization
+        </div>
+
+        <div class="skill-group">
+          <strong>Design:</strong>
+          Figma, Canva, Photoshop, Illustrator
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section">
+
+      <h2 class="section-title">Projects</h2>
+
+
+      <div class="project">
+
+        <div class="project-title">
+          Hallmark Excellence - E-Commerce Platform
+        </div>
+
+        <div class="project-tech">
+          React · Node.js · Express.js · Supabase · Cloudinary · Brevo
+        </div>
+
+        <p class="project-description">
+          Developed a complete perfume and attar e-commerce platform with
+          product management, categories, brands, authentication, cart,
+          checkout, order management, cloud image storage and transactional
+          customer/admin email notifications.
+        </p>
+
+      </div>
+
+
+      <div class="project">
+
+        <div class="project-title">
+          PRINTHUB - Online Printing Platform
+        </div>
+
+        <div class="project-tech">
+          React · Node.js · Express.js · MongoDB
+        </div>
+
+        <p class="project-description">
+          Built an online printing and binding platform allowing users to
+          upload PDF documents, select printing options, calculate pricing
+          and place printing orders.
+        </p>
+
+      </div>
+
+
+      <div class="project">
+
+        <div class="project-title">
+          Your Office HR - HR SaaS Website
+        </div>
+
+        <div class="project-tech">
+          React · HTML · CSS · JavaScript · UI/UX
+        </div>
+
+        <p class="project-description">
+          Designed and developed a modern SaaS landing page for an HR
+          management platform with responsive layouts, feature sections,
+          call-to-action components and business-focused UI.
+        </p>
+
+      </div>
+
+
+      <div class="project">
+
+        <div class="project-title">
+          Hijra Realty Group - Real Estate Website
+        </div>
+
+        <div class="project-tech">
+          HTML · CSS · JavaScript · Responsive Design
+        </div>
+
+        <p class="project-description">
+          Developed a professional real estate website focused on clean
+          visual presentation, responsive layouts, property information and
+          brand consistency.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CERTIFICATIONS / OTHER -->
+    <div class="two-column">
+
+      <section class="section">
+
+        <h2 class="section-title">
+          Core Strengths
+        </h2>
+
+        <ul class="simple-list">
+
+          <li>Problem Solving</li>
+          <li>Responsive Web Design</li>
+          <li>API Integration</li>
+          <li>Database Management</li>
+          <li>SEO Optimization</li>
+          <li>UI/UX Development</li>
+
+        </ul>
+
+      </section>
+
+
+      <section class="section">
+
+        <h2 class="section-title">
+          Interests
+        </h2>
+
+        <ul class="simple-list">
+
+          <li>Full-Stack Development</li>
+          <li>Web Technologies</li>
+          <li>Cloud Applications</li>
+          <li>E-Commerce Development</li>
+          <li>UI/UX Design</li>
+          <li>Technology &amp; Startups</li>
+
+        </ul>
+
+      </section>
+
+    </div>
+
+
+    <!-- DECLARATION -->
+    <section class="section">
+
+      <h2 class="section-title">
+        Additional Information
+      </h2>
+
+      <p class="summary">
+        Actively seeking opportunities to apply my software development
+        skills in a professional environment while continuing to learn
+        modern technologies and contribute to real-world products.
+      </p>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
